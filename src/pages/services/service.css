@@ -1,0 +1,297 @@
+.service-page {
+    .service-hero {
+        height: 100vh;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--background-color);
+
+        .content {
+            text-align: center;
+            width: 68%;
+            img {
+                width: 221px;
+                margin-bottom: 26px;
+            }
+            h1 {
+                font-size: 40px;
+                font-weight: 800;
+                line-height: 56px;
+            }
+            p {
+                font-size: var(--font-size-base);
+                line-height: 160%;
+                margin-top: 38px;
+            }
+            button {
+                background-color: #FEB81E;
+                padding: 12px 24px 12px 24px;
+                border-radius: 16px;
+                margin-top: 20px;
+                border: none;
+                font-size: var(--font-size-base);
+                font-weight: 700;
+                line-height: 140%;
+                letter-spacing: 0.2px;
+                color: var(--background-color);
+                cursor: pointer;
+            }
+        }
+    }
+
+    .business-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/Business_tour_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .corporate-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/service_page_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .holiday-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/Holidays_tour_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .visa-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/Visa_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .student-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/Students_tour_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .trade-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/Traid_dair_danner_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .mice-hero {
+        background: linear-gradient(#12121280, #12121280),
+            url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/MICE_bg.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+
+
+    /* our services */
+    .our-services-section {
+        text-align: center;
+        padding-block: 56px 115px;
+
+        img {
+            width: 162px;
+
+        }
+
+        h2 {
+            font-size: var(--font-size-xxl);
+            font-weight: 600;
+            line-height: 54px;
+            margin-top: 4px;
+        }
+
+        /* service cards */
+        .service-cards {
+            display: flex;
+            align-items: center;
+            align-items: center;
+            justify-content: center;
+            padding-inline: 40px;
+            margin-top: 24px;
+            gap: 53px;
+        }
+
+        .section-2 {
+            margin-top: 34px;
+        }
+    }
+
+    /* process section */
+    .process-section {
+        background-color: var(--secondary-color);
+        padding-block: 31px 57px;
+        text-align: center;
+
+        img {
+            width: 162px;
+        }
+
+        h3 {
+            margin-block: 13px 8px;
+            font-weight: 600;
+            line-height: 130%;
+            font-size: 32px;
+        }
+
+        p {
+            font-size: var(--font-size-base);
+            line-height: 180%;
+        }
+
+        .process-cards {
+            margin-top: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 42px;
+            align-items: center;
+            justify-content: center;
+
+            .card {
+                text-align: center;
+
+                .icon {
+                    margin-inline: auto;
+                    width: 60px;
+                    height: 60px;
+                    border-radius: 20px;
+                    background-color: #7C94FF33;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    img {
+                        width: 39px;
+                        height: 39px;
+                    }
+
+                }
+
+                h4 {
+                    font-size: var(--font-size-lg);
+                    line-height: 32px;
+                    font-weight: 700;
+                    margin-block: 16px 8px;
+                }
+
+                p {
+                    font-size: var(--font-size-sm);
+                    line-height: 32px;
+
+                }
+            }
+        }
+
+    }
+
+    /* service card */
+    .service-we-offer-card {
+        text-align: start;
+        height: 287px;
+        width: 277px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background-color: var(--background-color);
+        border-radius: 15px;
+        box-shadow: 0 0 18px 0 #00000014;
+        padding: 8px 0px 16px 16px;
+
+        img {
+            width: 100px;
+            height: 100px;
+        }
+
+        h4 {
+            padding-bottom: 8px;
+            font-size: var(--font-size-lg);
+            font-weight: 700;
+            line-height: 32px;
+        }
+
+        p {
+            font-size: var(--font-size-sm);
+            line-height: 32px;
+        }
+    }
+}
+
+/* responsive  */
+
+@media screen and (max-width:1080px) {
+    .service-page {
+        .service-hero {
+            height: 100vh;
+
+            .content {
+                margin-block: 20px;
+                text-align: center;
+                width: 95%;
+            }
+        }
+
+        .our-services-section {
+            .service-cards {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: start;
+                padding-inline: 40px;
+                margin-top: 24px;
+                gap: 53px;
+            }
+
+            .section-2 {
+                margin-top: 34px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:600px) {
+    .service-page {
+        .service-hero {
+            height: 100vh;
+
+            .content {
+                margin-block: 20px;
+                text-align: center;
+                width: 95%;
+            }
+        }
+
+        .our-services-section {
+            .service-cards {
+                justify-content: center;
+                padding-inline: 20px;
+            }
+
+            .section-2 {
+                margin-top: 34px;
+            }
+        }
+
+        .process-section {
+            padding-inline: 20px;
+        }
+    }
+}
+
+.dropdown-toggle::after{
+    display: none !important;
+}

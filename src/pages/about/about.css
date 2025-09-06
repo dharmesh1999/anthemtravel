@@ -1,0 +1,709 @@
+.about-page {
+    .about-hero-hero {
+        background: url("https://trending-object.s3.ap-south-1.amazonaws.com/anthem_travels/services/compressed/about-banner.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        height: 100vh;
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .overlay-content {
+                background-color: black;
+                width: 50%;
+                height: auto;
+                text-align: center;
+                padding: 24px;
+                border-radius: 10px;
+                color: var(--background-color);
+
+                img {
+                    width: 153px;
+                }
+
+                h2 {
+                    margin-top: 26px;
+                    font-size: 40px;
+                    font-weight: 800;
+                    line-height: 56px;
+                }
+
+                p {
+                    margin-top: 8px;
+                    font-size: var(--font-size-base);
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+
+    .who-we-are-section {
+        display: flex;
+        align-items: start;
+        padding-inline: 97px;
+        padding-block: 107px;
+        gap: 74px;
+
+        .left {
+            img {
+                width: 450px;
+                height: 435px;
+            }
+        }
+
+        .right {
+
+            img {
+                width: 153px;
+                padding-bottom: 13px;
+            }
+
+            h3 {
+                font-size: var(--font-size-xxl);
+                font-weight: 700;
+                line-height: 130%;
+                margin-bottom: 16px;
+
+                .text-blue {
+                    color: #7C94FF;
+                }
+            }
+
+            p {
+                font-size: var(--font-size-sm);
+                line-height: 180%;
+            }
+        }
+
+
+    }
+
+    .our-services {
+        .container {
+            padding-inline: 108px;
+            padding-bottom: 21px;
+            display: flex;
+            align-items: start;
+            cursor: pointer;
+            gap: 40px;
+
+            .left {
+                width: 40%;
+                padding-block: 81px;
+
+                img {
+                    width: 190px;
+
+                }
+
+                h3 {
+                    margin-top: 20px;
+                    font-size: 24px;
+                    font-weight: 600;
+                    line-height: 130%;
+                    margin-bottom: 8px;
+                }
+
+                p {
+                    font-size: var(--font-size-sm);
+                    line-height: 180%;
+                }
+            }
+
+            .right {
+                display: flex;
+                gap: 34px;
+
+                .card {
+                    background-color: var(--background-color);
+                    width: 287px;
+                    height: 227px;
+                    border-radius: 16px;
+                    padding: 31px 35px 18px 35px;
+                    text-align: center;
+                    border: 0.2px solid #6E7070;
+                    box-shadow: 0 4px 4px 0 #00000026;
+
+                    img {
+                        width: 40px;
+                        height: 40px;
+                        margin-bottom: 23px;
+                        filter: invert(0);
+                    }
+
+                    h4 {
+                        font-size: 18px;
+                        font-weight: 500;
+                        line-height: 180%;
+                        margin-bottom: 8px;
+                    }
+
+                    p {
+                        font-size: var(--font-size-sm);
+                        line-height: 180%;
+                    }
+
+                    &:hover {
+                        background-color: #121212;
+
+                        img {
+                            filter: invert(1);
+                        }
+
+                        h4 {
+                            color: #fff;
+                        }
+
+                        p {
+                            color: #fff;
+                        }
+
+                    }
+                }
+
+                .col-1 {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 40px;
+                    margin-top: -74px;
+                }
+
+                .col-2 {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 40px;
+                }
+            }
+        }
+
+        background-color: var(--secondary-color);
+    }
+
+    .our-promise-section {
+        display: flex;
+        align-items: start;
+        padding-inline: 131px;
+        padding-block: 97px;
+        gap: 23px;
+
+        .left {
+            width: 50%;
+
+            img {
+                width: 162px;
+                margin-bottom: 13px;
+            }
+
+            h3 {
+                font-size: var(--font-size-xxl);
+                font-weight: bold;
+                line-height: 130%;
+                margin-bottom: 18px;
+            }
+
+            p {
+                font-size: var(--font-size-sm);
+                line-height: 180%;
+            }
+
+            .reliability-text {
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                color: #7C94FF;
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 180%;
+                margin-top: 20px;
+
+                .border {
+                    width: 100px;
+                    border: 5px solid #7C94FF;
+                }
+
+            }
+        }
+
+        .right {
+            width: 50%;
+
+            img {
+                width: 463px;
+                height: 327px;
+            }
+        }
+    }
+
+    .team-member-section {
+        text-align: center;
+        background-color: var(--secondary-color);
+        padding-top: 21px;
+
+        img {
+            width: 221px;
+            margin-top: 10px;
+        }
+
+        h2 {
+            padding-top: 20px;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 130%;
+        }
+
+        .team-images {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-inline: 153px;
+            gap: 47px;
+            padding-block: 26px 35px;
+
+            .team {
+                position: relative;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                width: 153px;
+
+                .overlay {
+                    overflow: hidden;
+                    border-radius: 644px;
+                    position: absolute;
+                    top: 10px;
+                    left: 0;
+                    height: 96%;
+                    width: 100%;
+                    background-color: rgba(0, 0, 0, 0.418);
+                    color: var(--background-color);
+                    display: flex;
+                    justify-content: center;
+                    align-items: start;
+                    writing-mode: sideways-rl;
+                    text-orientation: mixed;
+                    font-size: 1.2rem;
+                    opacity: 0;
+                    transition: opacity 0.4s ease;
+                    pointer-events: none;
+
+                    p {
+                        rotate: -180deg;
+                    }
+                }
+
+                img {
+                    width: 100%;
+                    cursor: pointer;
+                }
+
+                &:hover .overlay {
+                    opacity: 1;
+                }
+
+                &:nth-child(even) {
+                    margin-top: 80px;
+                }
+            }
+
+        }
+
+    }
+
+    /* our impact */
+    .our-impact-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-block: 107px;
+        padding-inline: 162px;
+
+        .left {
+            img {
+                width: 162px;
+                margin-bottom: 13px;
+            }
+
+            h2 {
+                font-size: var(--font-size-xxl);
+                font-weight: bold;
+                line-height: 130%;
+            }
+        }
+
+        .impact-cards {
+            display: flex;
+            align-items: center;
+            gap: 42px;
+
+            .card {
+                background-color: var(--secondary-color);
+                border: 1px solid #7C94FF;
+                box-shadow: var(--shadow-sm);
+                width: 178px;
+                height: 186px;
+                border-radius: 16px;
+                padding-block: 26px;
+                padding-inline: 9px;
+                text-align: center;
+
+                h4 {
+                    font-size: 36px;
+                    font-weight: bold;
+                    line-height: 180%;
+                    color: #7C94FF;
+                    margin-bottom: 11px;
+                }
+
+                p {
+                    font-size: var(--font-size-base);
+                    line-height: 180%;
+                }
+            }
+        }
+    }
+
+}
+
+
+/* responsive */
+
+@media screen and (min-width:1440px) {
+    .who-we-are-section {
+        max-width: 1440px;
+        margin-inline: auto;
+    }
+
+    .our-services {
+        .container {
+            max-width: 1440px;
+            margin-inline: auto;
+        }
+
+    }
+
+    .team-member-section {
+        .container {
+
+            max-width: 1440px;
+            margin-inline: auto;
+        }
+
+    }
+
+    .our-promise-section {
+        max-width: 1440px;
+        margin-inline: auto;
+
+    }
+
+
+    .our-impact-section {
+        max-width: 1440px;
+        margin-inline: auto;
+
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .about-page {
+        .who-we-are-section {
+            padding-inline: 20px;
+            gap: 40px;
+        }
+
+        .our-services {
+            .container {
+                padding-inline: 108px;
+                padding-bottom: 21px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                cursor: pointer;
+                gap: 40px;
+
+                .left {
+                    width: 100%;
+                    text-align: center;
+                }
+
+                .right {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    gap: 34px;
+
+                    .col-1 {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 40px;
+                        margin-top: -74px;
+                    }
+
+                    .col-2 {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 40px;
+                    }
+                }
+            }
+        }
+
+        .our-promise-section {
+            display: flex;
+            align-items: start;
+            padding-inline: 20px;
+            padding-block: 97px;
+            gap: 23px;
+
+            .left {
+                width: 50%;
+
+                .reliability-text {
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: start;
+                    flex-direction: column-reverse;
+                    gap: 5px;
+                    color: #7C94FF;
+                }
+            }
+        }
+
+        .team-member-section {
+            .team-images {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+            }
+
+        }
+
+        .our-impact-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding-inline: 20px;
+            gap: 30px;
+
+            .impact-cards {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 42px;
+
+                .card {
+                    background-color: var(--secondary-color);
+                    border: 1px solid #7C94FF;
+                    box-shadow: var(--shadow-sm);
+                    width: 178px;
+                    height: 186px;
+                    border-radius: 16px;
+                    padding-block: 26px;
+                    padding-inline: 9px;
+                    text-align: center;
+
+                    h4 {
+                        font-size: 36px;
+                        font-weight: bold;
+                        line-height: 180%;
+                        color: #7C94FF;
+                        margin-bottom: 11px;
+                    }
+
+                    p {
+                        font-size: var(--font-size-base);
+                        line-height: 180%;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width:768px) {
+    .about-page {
+        .about-hero-hero {
+            .overlay {
+                width: 100%;
+
+                .overlay-content {
+                    background-color: black;
+                    width: 100%;
+                }
+            }
+        }
+
+        .who-we-are-section {
+            flex-wrap: wrap;
+            text-align: center;
+            align-items: start;
+            padding-inline: 20px;
+            padding-block: 50px;
+            gap: 74px;
+
+            .left {
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+        }
+
+        .our-promise-section {
+            display: flex;
+            text-align: center;
+            flex-direction: column;
+            align-items: start;
+            padding-inline: 20px;
+            padding-block: 50px;
+            gap: 23px;
+
+            .left {
+                width: 100%;
+            }
+
+            .right {
+                width: 100%;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+
+        .our-services {
+            .container {
+                padding-inline: 20px;
+                padding-bottom: 21px;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                cursor: pointer;
+                gap: 40px;
+                width: 100%;
+
+                .left {
+                    width: 100%;
+                    padding-block: 35px;
+                }
+
+                .right {
+                    margin-top: 20px;
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 34px;
+                }
+            }
+
+        }
+
+        .team-member-section {
+            .team-images {
+                width: 100%;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+                padding-inline: 50px;
+                gap: 30px;
+                padding-block: 26px 35px;
+
+                .team {
+
+                    .overlay {
+                        overflow: hidden;
+                        border-radius: 644px;
+                        position: absolute;
+                        top: 10px;
+                        left: 0;
+                        height: 96%;
+                        width: 100%;
+                        background-color: rgba(0, 0, 0, 0.418);
+                        color: var(--background-color);
+                        display: flex;
+                        justify-content: center;
+                        align-items: start;
+                        writing-mode: sideways-rl;
+                        text-orientation: mixed;
+                        font-size: 1.2rem;
+                        opacity: 0;
+                        transition: opacity 0.4s ease;
+                        pointer-events: none;
+
+                        p {
+                            rotate: -180deg;
+                        }
+                    }
+
+                    &:nth-child(even) {
+                        margin-top: 0px;
+                    }
+
+                    img {
+                        width: 100%;
+                        /* height: auto; */
+
+                    }
+                }
+            }
+
+        }
+
+        .our-impact-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding-inline: 20px;
+            padding-block: 50px;
+            gap: 30px;
+
+            .impact-cards {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 42px;
+
+                .card {
+                    background-color: var(--secondary-color);
+                    border: 1px solid #7C94FF;
+                    box-shadow: var(--shadow-sm);
+                    width: 178px;
+                    height: 186px;
+                    border-radius: 16px;
+                    padding-block: 26px;
+                    padding-inline: 9px;
+                    text-align: center;
+
+                    h4 {
+                        font-size: 36px;
+                        font-weight: bold;
+                        line-height: 180%;
+                        color: #7C94FF;
+                        margin-bottom: 11px;
+                    }
+
+                    p {
+                        font-size: var(--font-size-base);
+                        line-height: 180%;
+                    }
+                }
+            }
+        }
+    }
+}
