@@ -16,6 +16,8 @@ import StudentsGroupTravel from "./pages/services/StudentsGroupTravel/StudentsGr
 import Holiday from "./pages/services/Holiday";
 import Visa from "./pages/services/Visa";
 import CorporateMiscServices from "./pages/services/CorporateMiscServices/CorporateMiscServices";
+import "./App.css";
+import CaseStudy from "./pages/services/CaseStudy";
 
 function App() {
   return (
@@ -33,13 +35,20 @@ function App() {
           <Route path="/services/mice-tours" element={<Mice />} />
           <Route path="/services/business-tours" element={<Business />} />
           <Route path="/services/trade-fair" element={<TradeFair />} />
-          <Route path="/services/study-tours" element={<StudentsGroupTravel />} />
+          <Route
+            path="/services/study-tours"
+            element={<StudentsGroupTravel />}
+          />
+          <Route path="/services/case-study" element={<CaseStudy />} />
           <Route path="/services/holiday-packages" element={<Holiday />} />
           <Route path="/services/visa-tours" element={<Visa />} />
-    <Route path="/services/corporate-misc-services" element={<CorporateMiscServices />} />
+          <Route
+            path="/services/corporate-misc-services"
+            element={<CorporateMiscServices />}
+          />
         </Routes>
         <Footer />
-  <WhatsappButton />
+        <WhatsappButton />
       </BrowserRouter>
     </div>
   );

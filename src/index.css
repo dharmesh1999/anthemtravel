@@ -1,3 +1,7 @@
+/* src/index.css or src/App.css */
+@import "tailwindcss";
+@tailwind utilities;
+
 :root {
     --primary-color: #FEB81E;
     --secondary-color: #EFF2FF;

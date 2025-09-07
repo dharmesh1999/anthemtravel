@@ -35,6 +35,7 @@ function About() {
             }
             alt="who we are section image"
           />
+          At Anthem Travel, we specialize in ma
         </div>
         <div className="right">
           <img

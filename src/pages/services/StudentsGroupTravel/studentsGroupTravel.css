@@ -160,6 +160,7 @@
 .image-content {
   flex: 1;
   position: relative;
+;
 }
 
 .main-image {
@@ -177,10 +178,10 @@
 .secondary-image {
   position: absolute;
   bottom: -30px;
-  right: -30px;
-  width: 200px;
-  height: 150px;
-  z-index: 1;
+  left: -30px;
+  width: 290px;
+  height: 220px;
+  z-index: 10;
 }
 
 .secondary-image img {
@@ -188,7 +189,7 @@
   height: 100%;
   object-fit: cover;
   border-radius: 10px;
-  border: 4px solid white;
+  border: 1px solid white;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 

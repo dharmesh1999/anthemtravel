@@ -32,11 +32,7 @@ function Header() {
       <div className="header-container">
         <div className="logo_box">
           <Link to="/">
-            <img
-              className="logo"
-              src={logoImg}
-              alt="logo"
-            />
+            <img className="logo" src={logoImg} alt="logo" />
           </Link>
         </div>
         <button className="menu_icon" onClick={() => setMenuOpen(!menuOpen)}>
@@ -54,28 +50,76 @@ function Header() {
                 About Us
               </NavLink>
             </li>
-            <li className="services-dropdown"
+            <li
+              className="services-dropdown"
               onMouseEnter={() => setServicesOpen(true)}
-              onMouseLeave={() => setServicesOpen(false)}>
-              <button className="dropdown-toggle"
+              onMouseLeave={() => setServicesOpen(false)}
+            >
+              <button
+                className="dropdown-toggle"
                 onClick={() => setServicesOpen((open) => !open)}
-                style={{ display: "flex", alignItems: "center", background: "none", border: "none", cursor: "pointer", font: "inherit", padding: 0 }}>
-                Services <IoIosArrowDown style={{ marginLeft: 4, transform: servicesOpen ? "rotate(180deg)" : "none", transition: "transform 0.2s" }} />
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  background: "none",
+                  border: "none",
+                  cursor: "pointer",
+                  font: "inherit",
+                  padding: 0,
+                }}
+              >
+                Services{" "}
+                <IoIosArrowDown
+                  style={{
+                    marginLeft: 4,
+                    transform: servicesOpen ? "rotate(180deg)" : "none",
+                    transition: "transform 0.2s",
+                  }}
+                />
               </button>
               <ul className={`dropdown-menu${servicesOpen ? " show" : ""}`}>
                 <li>
-                  <NavLink to="/services/corporate-service" onClick={() => { setMenuOpen(false); setServicesOpen(false); }}>
+                  <NavLink
+                    to="/services/corporate-service"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
                     Corporate & Mice
                   </NavLink>
                 </li>
                 <li>
-                  <NavLink to="/services/study-tours" onClick={() => { setMenuOpen(false); setServicesOpen(false); }}>
+                  <NavLink
+                    to="/services/study-tours"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
                     Students Group
                   </NavLink>
                 </li>
                 <li>
-                  <NavLink to="/services/trade-fair" onClick={() => { setMenuOpen(false); setServicesOpen(false); }}>
+                  <NavLink
+                    to="/services/trade-fair"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
                     Trade Fair
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink
+                    to="/services/case-study"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
+                    Case Study
                   </NavLink>
                 </li>
 
@@ -85,19 +129,36 @@ function Header() {
                   </NavLink>
                 </li> */}
                 <li>
-                  <NavLink to="/services/business-tours" onClick={() => { setMenuOpen(false); setServicesOpen(false); }}>
+                  <NavLink
+                    to="/services/business-tours"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
                     Business
                   </NavLink>
                 </li>
-                
-    
+
                 <li>
-                  <NavLink to="/services/holiday-packages" onClick={() => { setMenuOpen(false); setServicesOpen(false); }}>
+                  <NavLink
+                    to="/services/holiday-packages"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
                     Holiday
                   </NavLink>
                 </li>
                 <li>
-                  <NavLink to="/services/visa-tours" onClick={() => { setMenuOpen(false); setServicesOpen(false); }}>
+                  <NavLink
+                    to="/services/visa-tours"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setServicesOpen(false);
+                    }}
+                  >
                     Visa
                   </NavLink>
                 </li>
